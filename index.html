@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta name="description" content="Daniel Creative - Premium flyer design, logo design, website design, video editing in Abuja. Order via WhatsApp.">
+<meta name="keywords" content="flyer design Abuja, logo design Nigeria, video editing, Daniel Creative">
+<meta name="author" content="Daniel Creative">
+<link rel="canonical" href="https://your-site.netlify.app">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniel Creative Design</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- VIDEO BACKGROUND -->
+<video autoplay muted loop playsinline id="bg-video">
+  <source src="bg.mp4" type="video/mp4">
+</video>
+
+<header class="glass">
+<h1 class="color-shift"> DC ✦ Daniel Creative</h1>
+<input type="text" id="search" placeholder="🔍Search services...">
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee glass">
+  <div class="marquee-track" id="marqueeTrack"></div>
+</div>
+
+<!-- CATEGORY -->
+<div class="categories">
+  <button onclick="filterProducts('All')">All</button>
+  <button onclick="filterProducts('Flyer')">Flyers</button>
+  <button onclick="filterProducts('Design')">Design</button>
+  <button onclick="filterProducts('Other')">Others</button>
+</div>
+
+<!-- PRODUCTS -->
+<div class="container" id="products"></div>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal" id="checkout">
+  <div class="modal-content glass">
+    <span class="close" onclick="closeModal()">✖</span>
+    <h3 id="productTitle"></h3>
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="text" id="phone" placeholder="Phone Number">
+    <textarea id="details" placeholder="Additional details"></textarea>
+    <button onclick="sendOrder()">Send via WhatsApp</button>
+  </div>
+</div>
+
+<footer>
+    <p>© 2026 Daniel Creative</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
